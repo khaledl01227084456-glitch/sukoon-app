@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سكون</string>
+    <string name="tile_label">سكون</string>
+    <string name="widget_label">سكون - قفل التطبيقات</string>
+    <string name="accessibility_service_label">سكون - إيقاف إجباري تلقائي</string>
+    <string name="accessibility_service_description">يُستخدم فقط عند الضغط على زر قفل التطبيقات في وضع إمكانية الوصول للضغط تلقائياً على زر إيقاف إجباري وموافق في صفحة معلومات كل تطبيق محدد. لا يجمع أي بيانات ولا يستخدم VPN.</string>
+</resources>
